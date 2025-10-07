@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Dine Restaurant | Digital Menu</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff9ff3, #feca57, #ff6b6b);
+            background-size: 400% 400%;
+            animation: gradientMove 10s infinite alternate;
+        }
+
+        @keyframes gradientMove {
+            0% {
+                background-position: left;
+            }
+
+            100% {
+                background-position: right;
+            }
+        }
+
+        .menu-card {
+            width: 80%;
+            max-width: 800px;
+            margin: 60px auto;
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 40px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+            color: #2d3436;
+            animation: fadeIn 1.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            text-align: center;
+            color: #e84118;
+            text-shadow: 2px 2px #fbc531;
+            font-size: 2.5em;
+        }
+
+        h2 {
+            text-align: center;
+            color: #192a56;
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            color: #0097e6;
+            border-bottom: 3px solid #00cec9;
+            display: inline-block;
+            margin-top: 30px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        li {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            border-bottom: 1px dashed rgba(0, 0, 0, 0.2);
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            background-color: rgba(255, 255, 255, 0.5);
+            transform: scale(1.03);
+            border-radius: 10px;
+        }
+
+        li span {
+            color: #e84118;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #353b48;
+            font-style: italic;
+            font-size: 15px;
+        }
+
+        .emoji {
+            margin-right: 5px;
+        }
+
+        @media (max-width: 600px) {
+            .menu-card {
+                width: 90%;
+                padding: 25px;
+            }
+
+            li {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="menu-card">
+        <h1>🍽️ Royal Dine Restaurant 🍽️</h1>
+        <h2>~ Where Taste Meets Perfection ~</h2>
+
+        <h3>🥗 Starters</h3>
+        <ul>
+            <li>Veg Manchurian <span>₹120</span></li>
+            <li>Paneer Tikka <span>₹150</span></li>
+            <li>Chicken 65 <span>₹170</span></li>
+            <li>Masala Fries <span>₹90</span></li>
+        </ul>
+
+        <h3>🍛 Main Course</h3>
+        <ul>
+            <li>Butter Naan with Paneer Butter Masala <span>₹200</span></li>
+            <li>Veg Fried Rice <span>₹150</span></li>
+            <li>Chicken Biryani <span>₹210</span></li>
+            <li>Special Veg Thali <span>₹180</span></li>
+        </ul>
+
+        <h3>🍰 Desserts</h3>
+        <ul>
+            <li>Chocolate Brownie <span>₹130</span></li>
+            <li>Gulab Jamun <span>₹80</span></li>
+            <li>Ice Cream Sundae <span>₹110</span></li>
+            <li>Fruit Salad <span>₹90</span></li>
+        </ul>
+
+        <h3>☕ Beverages</h3>
+        <ul>
+            <li>Fresh Lime Soda <span>₹60</span></li>
+            <li>Cold Coffee <span>₹90</span></li>
+            <li>Masala Tea <span>₹50</span></li>
+            <li>Mango Smoothie <span>₹100</span></li>
+        </ul>
+
+        <footer>
+            🌟 “Good food is the foundation of genuine happiness.” 🌟
+            <br>Thank you for dining with us ❤️
+        </footer>
+    </div>
+
+</body>
+
+</html>
